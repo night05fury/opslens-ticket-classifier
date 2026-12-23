@@ -1,0 +1,25 @@
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+font = "sans-serif"
+baseRadius = "0.5rem"
+
+[theme.light]
+primaryColor = "#013220"
+backgroundColor = "#F7F9F8"
+secondaryBackgroundColor = "#EBF0ED"
+textColor = "#13211B"
+borderColor = "#D0DCD5"
+linkColor = "#0B5D3F"
+
+[theme.dark]
+primaryColor = "#1B7A54"
+backgroundColor = "#0E1512"
+secondaryBackgroundColor = "#16211D"
+textColor = "#ECF3EF"
+borderColor = "#2A3C34"
+linkColor = "#6EE7B7"
