@@ -146,7 +146,7 @@ tab_single, tab_batch, tab_model = st.tabs(
 # Tab 1: Single Ticket Triage
 # ---------------------------------------------------------------------------
 with tab_single:
-    form_col, result_col = st.columns([1.1, 1.0], gap="large")
+    form_col, result_col = st.columns([1.0, 1.15], gap="large")
 
     with form_col:
         with st.card(
@@ -247,7 +247,7 @@ with tab_single:
                         icon=":material/check_circle:",
                     )
 
-                m1, m2, m3 = st.columns(3)
+                m1, m2 = st.columns(2)
                 m1.metric(
                     "Confidence",
                     f"{result.confidence:.1%}",
@@ -260,15 +260,12 @@ with tab_single:
                     border=True,
                     height="stretch",
                 )
-                m3.metric(
-                    "Inference",
-                    f"{result.latency_ms:.1f} ms",
-                    border=True,
-                    height="stretch",
-                )
 
+                scope_parts = []
                 if team_info.get("scope"):
-                    st.caption(f"**Queue scope:** {team_info['scope']}")
+                    scope_parts.append(f"**Queue scope:** {team_info['scope']}")
+                scope_parts.append(f"**Latency:** {result.latency_ms:.1f} ms")
+                st.caption(" · ".join(scope_parts))
 
                 prob_df = pd.DataFrame(
                     [
