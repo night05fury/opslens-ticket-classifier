@@ -7,6 +7,8 @@ gatherUsageStats = false
 [theme]
 font = "sans-serif"
 baseRadius = "0.5rem"
+paddingTop = "1.5rem"
+paddingBottom = "2rem"
 
 [theme.light]
 primaryColor = "#013220"
@@ -15,6 +17,7 @@ secondaryBackgroundColor = "#EBF0ED"
 textColor = "#13211B"
 borderColor = "#D0DCD5"
 linkColor = "#0B5D3F"
+chartCategoricalColors = ["#013220", "#1B7A54", "#0B5D3F", "#3B82F6", "#D97706", "#64748B"]
 
 [theme.dark]
 primaryColor = "#1B7A54"
@@ -23,3 +26,4 @@ secondaryBackgroundColor = "#16211D"
 textColor = "#ECF3EF"
 borderColor = "#2A3C34"
 linkColor = "#6EE7B7"
+chartCategoricalColors = ["#34D399", "#10B981", "#60A5FA", "#FBBF24", "#A78BFA", "#94A3B8"]
